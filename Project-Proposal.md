@@ -1,4 +1,6 @@
 
+
+
 # CatalystBD: The Next Gen Job Platform
 
 **CatalystBD** is an AI-based job portal designed to improve hiring efficiency in Bangladesh by matching candidates with jobs through smart resume analysis and job-fit recommendations.
@@ -53,3 +55,4 @@ Powered by **Recurrent Neural Networks (RNNs)** and **Large Language Models (LLM
 
 - Vishruth et al. (2020), Roy et al. (2019), Alsaif et al. (2022), and more.
 
+[CSE299_Project_Proposal.pdf](https://github.com/user-attachments/files/20852708/CSE299_Project_Proposal.pdf)
