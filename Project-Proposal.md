@@ -1,7 +1,7 @@
 
 
 
-# CatalystBD: The Next Gen Job Platform
+# JobMarket: The Next Gen Job Platform
 
 **CatalystBD** is an AI-based job portal designed to improve hiring efficiency in Bangladesh by matching candidates with jobs through smart resume analysis and job-fit recommendations.
 
