@@ -1,3 +1,5 @@
+
+
 # JobMarket: The Next Gen Job Platform  
 
 ## Project Overview  
@@ -78,3 +80,5 @@ The project is a **web application** built with three main components:
 ## Conclusion  
 
 **JobMarket** offers an effective, AI-based solution to Bangladesh's unemployment problem by creating a more **efficient, transparent, and accessible** job market. By leveraging advanced technology like **DistilBERT** and **LLMs**, the platform aims to significantly reduce wasted resources and accelerate career progression for the nation’s youth.  
+
+[CSE299 Final Report .pdf](https://github.com/user-attachments/files/21823929/CSE299.Final.Report.pdf)
